@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -16 280 280"><defs><filter id="rwob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter></defs><rect x="-20.0" y="-16.0" width="280.0" height="280.0" fill="#1c0f12"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#rwob)">
+<g stroke="#f7ece4" stroke-width="5">
+<rect x="30" y="66" width="180" height="112" rx="18"/>
+<path d="M150 66v-8q0-6 6-6h18q6 0 6 6v8"/>
+<circle cx="120" cy="124" r="36"/><circle cx="120" cy="124" r="22"/>
+<path d="M108 114q6-8 16-7" stroke-width="4"/>
+<rect x="166" y="82" width="28" height="17" rx="5"/>
+<path d="M44 162h22" stroke-width="4"/>
+</g>
+<g stroke="#ff9ec4" stroke-width="5">
+<path d="M66 62C46 40 22 44 28 62c4 14 26 10 38 2"/>
+<path d="M70 62c8-28 34-34 38-16 3 14-20 20-36 18"/>
+<path d="M63 68c-8 12-16 20-26 26"/>
+<path d="M72 68c6 12 14 20 26 24"/>
+<circle cx="68" cy="63" r="5" fill="#ff9ec4" stroke="none"/>
+</g></g></svg>

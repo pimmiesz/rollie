@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 0 462 186" color="#f7ece4"><defs><style>@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap");</style><filter id="rwob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter></defs><text x="34" y="150" font-size="150" font-family="Great Vibes,Dancing Script,cursive" fill="currentColor">R</text>
+<g filter="url(#rwob)" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="212" cy="118" r="33"/><circle cx="212" cy="118" r="19"/><path d="M202 109q5-7 14-6" stroke-width="4"/>
+<g transform="translate(382 6) rotate(10)" stroke-width="4"><rect x="0" y="8" width="72" height="46" rx="9"/><path d="M46 8v-5h16v5"/><circle cx="33" cy="31" r="14"/><circle cx="33" cy="31" r="7"/><rect x="53" y="14" width="11" height="7" rx="3"/></g>
+</g>
+<g filter="url(#rwob)" transform="translate(196 80) scale(.8) rotate(-8)" fill="none" stroke="var(--pink,#ff9ec4)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-2 0C-22-22-46-18-40 0c4 14 26 10 38 2"/><path d="M2 0c8-28 34-34 38-16 3 14-20 20-36 18"/><path d="M-5 6c-8 12-16 20-26 26"/><path d="M4 6c6 12 14 20 26 24"/><circle r="5" fill="var(--pink,#ff9ec4)" stroke="none"/></g>
+<text x="250" y="150" font-size="150" font-family="Great Vibes,Dancing Script,cursive" fill="currentColor">llie</text></svg>
